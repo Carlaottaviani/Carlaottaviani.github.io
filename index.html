@@ -267,6 +267,49 @@
       .hh-copy{gap:18px}
       .contact h2{font-size:clamp(4rem,18vw,6rem)}
     }
+  
+    /* Short-form video gallery */
+    #short-form{scroll-margin-top:88px}
+    .short-form-cta{margin-top:26px;gap:14px;position:relative;z-index:3;background:var(--ink);color:white;font-size:.88rem;padding:12px 19px;border-color:var(--ink)}
+    .short-form-cta:hover{background:var(--teal);border-color:var(--teal);transform:translateY(-2px)}
+    .short-form-cta:focus-visible,.short-video:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
+    .short-form-cta .short-form-arrow{font-size:1.15em}
+    .short-form-head{display:grid;grid-template-columns:1fr minmax(240px,380px);gap:35px;align-items:end;margin-bottom:40px}
+    .short-form-head .section-copy{margin:0;color:#50586b;font-size:1rem;line-height:1.65}
+    .short-gallery{background:var(--paper);border:1px solid var(--line);border-radius:36px;padding:44px 40px 12px}
+    .short-group{display:grid;grid-template-columns:minmax(160px, .76fr) minmax(0, 3.24fr);gap:30px;padding:30px 0 38px;align-items:start}
+    .short-group+ .short-group{border-top:1px solid var(--line);padding-top:38px}
+    .short-group h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(2rem,2.8vw,3rem);line-height:1.02;letter-spacing:-.02em}
+    .short-group-desc{margin:12px 0 0;color:#596176;font-size:.9rem;line-height:1.6;max-width:230px}
+    .short-reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+    .short-card{min-width:0;margin:0}
+    .short-video-frame{border-radius:20px;overflow:hidden;background:#161923;box-shadow:0 12px 28px rgba(23,26,43,.13);aspect-ratio:9/16;position:relative}
+    .short-video{width:100%;height:100%;object-fit:contain;background:#14151e}
+    .short-caption{padding:14px 2px 0}
+    .short-caption small{display:block;font-size:.72rem;font-weight:700;color:var(--teal);letter-spacing:.07em;text-transform:uppercase;line-height:1.4}
+    .short-caption strong{display:block;font-size:.98rem;font-weight:600;line-height:1.35;color:var(--ink);margin-top:5px}
+    @media(max-width:960px){
+      .short-gallery{padding:24px 26px 6px}
+      .short-group{grid-template-columns:1fr;gap:20px;padding:22px 0 30px}
+      .short-group-desc{max-width:520px}
+      .short-form-head{grid-template-columns:1fr;gap:18px}
+    }
+    @media(max-width:640px){
+      #short-form{scroll-margin-top:78px}
+      .short-gallery{padding:15px 16px 0;border-radius:26px}
+      .short-group{gap:18px;padding:18px 0 28px}
+      .short-group+.short-group{padding-top:28px}
+      .short-reels{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+      .short-video-frame{border-radius:14px}
+      .short-caption strong{font-size:.85rem}
+      .short-caption small{font-size:.63rem}
+    }
+    @media(max-width:390px){
+      .short-reels{grid-template-columns:1fr;max-width:280px;margin:auto}
+      .short-caption strong{font-size:.94rem}
+      .short-caption small{font-size:.7rem}
+    }
+
   </style>
 </head>
 <body>
@@ -372,7 +415,7 @@
           </div>
           <div class="media-row">
             <div class="phone-shell"><video controls playsinline preload="metadata"><source src="portfolio-vertical.mp4" type="video/mp4"></video></div>
-            <div class="media-copy"><h4>Short-form video content</h4><p class="block-lang" data-lang="en">Educational financial content adapted into vertical video. End-to-end production: strategy, script, filming, editing, copywriting and publishing.</p><p class="block-lang" data-lang="es">Contenido financiero educativo adaptado a video vertical. Producción end-to-end: estrategia, guion, grabación, edición, copy y publicación.</p><div class="mini-tags"><span>Video Editing</span><span>Motion</span><span>Educational Content</span><span>Short-form</span></div></div>
+            <div class="media-copy"><h4>Short-form video content</h4><p class="block-lang" data-lang="en">Educational financial content adapted into vertical video. End-to-end production: strategy, script, filming, editing, copywriting and publishing.</p><p class="block-lang" data-lang="es">Contenido financiero educativo adaptado a video vertical. Producción end-to-end: estrategia, guion, grabación, edición, copy y publicación.</p><div class="mini-tags"><span>Video Editing</span><span>Motion</span><span>Educational Content</span><span>Short-form</span></div><a class="btn short-form-cta" href="#short-form"><span data-lang="en">Explore more short-form videos</span><span data-lang="es">Ver más videos cortos</span><span class="short-form-arrow" aria-hidden="true">↓</span></a></div>
           </div>
           <div class="long-video-row">
             <a class="video-poster cover-poster" href="https://youtu.be/BpnRMEGmqEI?si=R1zS-AdCJ6uB89u1" target="_blank" rel="noopener">
@@ -463,6 +506,120 @@
       </div>
     </section>
 
+
+    <section class="project" id="short-form">
+      <div class="wrap">
+        <div class="short-form-head reveal">
+          <h2 class="project-title"><span data-lang="en">Short-form video editing</span><span data-lang="es">Edición de videos cortos</span></h2>
+          <div>
+            <p class="section-copy block-lang" data-lang="en">A selection of videos I’ve edited across different industries, formats and creative approaches.</p>
+            <p class="section-copy block-lang" data-lang="es">Una selección de videos que he editado para distintas industrias, formatos y enfoques creativos.</p>
+          </div>
+        </div>
+        <div class="short-gallery">
+          <div class="short-group">
+            <div class="reveal">
+              <h3><span data-lang="en">Dynamic editing</span><span data-lang="es">Edición dinámica</span></h3>
+              <p class="short-group-desc block-lang" data-lang="en">Talking heads, captions, pacing and visual support.</p>
+              <p class="short-group-desc block-lang" data-lang="es">Personas frente a cámara, subtítulos, ritmo y recursos visuales.</p>
+            </div>
+            <div class="short-reels">
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/market-outlook.jpg" aria-labelledby="short-title-market-outlook"><source src="shortform/market-outlook.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Portfolio S.A.</small>
+                  <strong id="short-title-market-outlook"><span data-lang="en">Market outlook 2027</span><span data-lang="es">Perspectivas de mercado 2027</span></strong>
+                </figcaption>
+              </figure>
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/financial-strategy.jpg" aria-labelledby="short-title-financial-strategy"><source src="shortform/financial-strategy.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Portfolio S.A.</small>
+                  <strong id="short-title-financial-strategy"><span data-lang="en">Investment strategy</span><span data-lang="es">Estrategia de inversión</span></strong>
+                </figcaption>
+              </figure>
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/nsg-motivation.jpg" aria-labelledby="short-title-nsg-motivation"><source src="shortform/nsg-motivation.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>NorthStar Group</small>
+                  <strong id="short-title-nsg-motivation"><span data-lang="en">Motivational storytelling</span><span data-lang="es">Storytelling motivacional</span></strong>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="short-group">
+            <div class="reveal">
+              <h3><span data-lang="en">Trend-driven content</span><span data-lang="es">Contenido inspirado en tendencias</span></h3>
+              <p class="short-group-desc block-lang" data-lang="en">Connecting cultural moments and recognizable references with a brand’s story.</p>
+              <p class="short-group-desc block-lang" data-lang="es">Conectar momentos culturales y referencias conocidas con la historia de una marca.</p>
+            </div>
+            <div class="short-reels">
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/stranger-things.jpg" aria-labelledby="short-title-stranger-things"><source src="shortform/stranger-things.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Luxury Home Finders</small>
+                  <strong id="short-title-stranger-things"><span data-lang="en">What if Stranger Things was filmed in Chiang Mai?</span><span data-lang="es">¿Y si Stranger Things se filmara en Chiang Mai?</span></strong>
+                </figcaption>
+              </figure>
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/tangled-lanterns.jpg" aria-labelledby="short-title-tangled-lanterns"><source src="shortform/tangled-lanterns.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Luxury Home Finders</small>
+                  <strong id="short-title-tangled-lanterns"><span data-lang="en">A real-life Tangled moment</span><span data-lang="es">Un momento de Enredados en la vida real</span></strong>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="short-group">
+            <div class="reveal">
+              <h3><span data-lang="en">Travel & lifestyle storytelling</span><span data-lang="es">Storytelling de destinos</span></h3>
+              <p class="short-group-desc block-lang" data-lang="en">Immersive visuals, atmosphere and a sense of place.</p>
+              <p class="short-group-desc block-lang" data-lang="es">Recursos visuales, atmósfera y la esencia de cada lugar.</p>
+            </div>
+            <div class="short-reels">
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/chiang-mai-discover.jpg" aria-labelledby="short-title-chiang-mai-discover"><source src="shortform/chiang-mai-discover.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Luxury Home Finders</small>
+                  <strong id="short-title-chiang-mai-discover"><span data-lang="en">Discover Chiang Mai</span><span data-lang="es">Descubrí Chiang Mai</span></strong>
+                </figcaption>
+              </figure>
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/wat-pa-lat.jpg" aria-labelledby="short-title-wat-pa-lat"><source src="shortform/wat-pa-lat.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Luxury Home Finders</small>
+                  <strong id="short-title-wat-pa-lat"><span data-lang="en">Wat Pa Lat: a hidden escape</span><span data-lang="es">Wat Pa Lat: un rincón escondido</span></strong>
+                </figcaption>
+              </figure>
+              <figure class="short-card reveal">
+                <div class="short-video-frame">
+                  <video class="short-video" controls playsinline preload="none" poster="shortform/chiang-mai-clouds.jpg" aria-labelledby="short-title-chiang-mai-clouds"><source src="shortform/chiang-mai-clouds.mp4" type="video/mp4"></video>
+                </div>
+                <figcaption class="short-caption">
+                  <small>Luxury Home Finders</small>
+                  <strong id="short-title-chiang-mai-clouds"><span data-lang="en">A sea of clouds</span><span data-lang="es">Un mar de nubes</span></strong>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="about" class="about">
       <div class="wrap about-grid">
         <div class="about-photo reveal"><img src="carla-about.webp" alt="Carla Ottaviani outdoors"></div>
@@ -494,6 +651,10 @@
 
   document.querySelectorAll(".pdf-launch").forEach(link=>{link.addEventListener("click",e=>{ /* keep default in packaged version */ });});
 
+  // Only one portfolio video should play at a time.
+  document.querySelectorAll('video').forEach(video=>video.addEventListener('play',()=>{
+    document.querySelectorAll('video').forEach(other=>{if(other!==video&&!other.paused)other.pause()});
+  }));
   const articleData = {
     "article-aging": {title: 'Reversing the Clock: How Stem Cells Contribute to Anti-Aging Treatments', body: '<h4>The Science of Aging: Understanding the Cellular Mechanisms and Role of Stem Cells</h4><p>As we age, it&#x27;s no secret that our bodies undergo various changes. From the appearance of wrinkles and sagging skin to a decline in energy levels, the effects of aging are hard to ignore. But have you ever wondered what exactly causes these changes?</p><p>Well, it all boils down to the science of aging and the intricate cellular mechanisms at play. At the core of this fascinating process lies stem cells.</p><p>Stem cells are like the superheroes of our bodies, constantly working behind the scenes to keep us healthy and youthful. These remarkable cells have the ability to multiply and differentiate into various specialized cell types, such as skin cells or muscle cells.</p><p>They are essentially building blocks that help repair damaged tissues and maintain proper bodily functions. However, as we age, our stem cells begin to lose their effectiveness.</p><p>Their numbers decrease, and their regenerative powers diminish over time. This decline is partly due to a decrease in functionality as well as environmental factors like oxidative stress or inflammation.</p><p>Simply put, our stem cells start losing their mojo just when we need them most! But fear not – researchers have been diligently studying these cellular dynamics in order to uncover ways of harnessing stem cells&#x27; incredible potential for anti-aging purposes.</p><p>One key aspect researchers have discovered is that certain external factors can significantly impact stem cell function. For instance, exposure to harmful UV radiation from the sun or toxins from pollution can accelerate aging by damaging these crucial cells.</p><p>Fortunately, medical advances have discovered treatments that are able to repair tissues with new and fresh stem cells, in order to regenerate it, reduce the inflammation and improve the overall cellular function. At the Life Altering Stem Cells Therapy, there are cutting-edge therapies in this area, you can appointment a free consultation here.</p><p>By delving deeper into their role within our bodies&#x27; intricate cellular mechanisms, we can unlock new possibilities for rejuvenation and defy the hands of time. So stay tuned for more exciting revelations on how stem cells anti aging can revolutionize our approach towards staying young and vibrant!</p><h4>Unleashing Regenerative Potential: How Stem Cells Combat the Effects of Aging</h4><p>As we delve into the fascinating world of stem cells and their remarkable potential in fighting the effects of aging, we are met with a sense of awe and admiration for these tiny, but mighty, cellular powerhouses. Stem cells antiaging have garnered significant attention in recent years due to their unique ability to unleash a cascade of regenerative processes within our bodies.</p><p>At the heart of stem cells&#x27; anti-aging prowess lies their ability to differentiate into various specialized cell types.</p><p>This process, known as differentiation, allows stem cells to replace damaged or dying cells with fresh ones, rejuvenating tissues and organs.</p><p>As we&#x27;ve just said, with age, our body&#x27;s natural reservoirs of stem cells gradually decline in both quantity and quality. Consequently, the regenerative capacity diminishes, leading to common signs of aging such as wrinkles, reduced collagen production, and slower wound healing.</p><p>However, the innovative therapies aim to replenish these declining reserves.</p><p>One such approach involves harvesting adult stem cells from a patient&#x27;s own body (autologous transplantation) or sourcing them from compatible donors (allogeneic transplantation). These extracted stem cells are then processed and administered back into the patient&#x27;s body through various techniques such as injections or infusions.</p><p>Once reintroduced into the system, these rejuvenated stem cells anti aging spring into action by homing in on areas that require repair or regeneration. The transformative impact of this regenerative therapy is not limited solely to cosmetic benefits; it extends well beyond skin-deep.</p><p>Stem cell treatments have shown tremendous succesfull in addressing age-related conditions at their core by facilitating tissue repair and boosting immune system function. From improving joint mobility for individuals with arthritis to enhancing functions for those dealing with autoimmune conditions Lupus – there seems to be no limit to the potential applications of stem cells anti aging in promoting overall wellness.</p><p>In our next section, we will delve deeper into understanding how precisely these remarkable stem cells work at a cellular level to reverse the aging process.</p><p>From Wrinkles to Wellness: Exploring the Benefits of Stem Cell Therapies in Anti-Aging</p><p>When it comes to combating those pesky wrinkles and other signs of aging, we&#x27;re all on the lookout for the next big breakthrough.</p><p>One of the most remarkable advantages of stem cell therapies is their ability to stimulate collagen production. Collagen, a protein that keeps our skin firm and elastic, naturally decreases as we age.</p><p>This decrease can lead to sagging skin and deep wrinkles that seem impossible to get rid of. However, stem cells have the power to rejuvenate our skin by promoting collagen synthesis.</p><p>Through their regenerative properties, stem cells anti aging are able to kickstart the production of new collagen fibers, resulting in firmer and more youthful-looking skin. But wait, there&#x27;s more!</p><p>Stem cell therapies not only target wrinkles but also tackle a whole range of other age-related issues. For example, they can help improve overall skin tone and texture by reducing pigmentation irregularities such as age spots or sun damage.</p><p>Additionally, these cells have the ability to enhance cellular repair processes, speeding up wound healing and reducing scars. So whether you&#x27;re concerned about fine lines or want to address other signs of aging like uneven skin tone or old acne scars - stem cell therapies have got you covered.</p>'},
     "article-habits": {title: 'Healthy Habits to Enhance the Efficacy of Stem Cell Therapy', body: '<p>While Stem Cell Therapy has emerged as an innovative and remarkably effective treatment option for different medical conditions, there are some key habits that can improve the whole healing process.</p><p>The good habits that we’ll explore in this article not only can help you to optimize the outcomes of Stem Cell Therapy, but also they are able to have a significant impact on your overall health and well-being. For example, healthy habits can reduce the risk of developing chronic diseases like diabetes or heart conditions.</p><h4>A Healthy Exploration</h4><h4>Proper Nutrition:</h4><p>Maintaining a healthy and balanced diet is pretty important before, during, and after stem cell treatment.But don’t worry! This is not about a strict diet that bans you from eating anything. This is about having a balanced intake of essential nutrients, such as vitamins, minerals, and proteins. Furthermore, the researchers suggest that proper nutritional status positively influences stem cell function by supporting the body&#x27;s ability to regenerate and heal damaged tissues</p><h4>Regular Exercise:</h4><p>Engaging in regular exercise can help improve blood circulation, ensuring that oxygen and nutrients reach the targeted areas where stem cells are being deployed. By this way, exercise also stimulates stem cell release, and enhances the overall efficacy of stem cell treatment.</p><p>On the other hand, physical activity has been shown to promote the mobilization and migration of stem cells to damaged tissues, aiding in the regeneration process. For example, a study by Schmidt, A et al. (2009) demonstrated that intensive exercise increases the number of circulating mesenchymal stem cells.</p><h4>Adequate Sleep:</h4><p>Quality sleep is essential for cellular renewal and the healing process within the body. Normally, when you sleep your body shifts into recovery mode of most organism functions. During a stem cell treatment, this process multiplies its working and effectiveness. Aim for seven to eight hours of uninterrupted sleep can allow your body an optimal environment for maximizing the effects of stem cell treatment.</p><h4>Stress Management:</h4><p>Chronic stress can negatively impact cellular function and hinder the healing process. Engaging in stress-reducing activities, such as meditation, yoga, spending time in nature or engaging in hobbies you enjoy, can help to create an environment able to improve the efficacy of stem cell treatment.</p><p>Also it’s important to remember that individual responses to stem cell treatment may vary, and consulting with healthcare professionals in the field is crucial. You can schedule a free consultation at Life Altering Stem Cell Therapy here.</p><h4>What are Stem Cells?</h4><p>Stem cells are like super workers of our body function with the ability to develop into various specialized cell types (blood ,nerve or bone cells, etc.).They’re very different from other cell types and here are the main reasons:</p><p>Stem Cells are undifferentiated, which means that they cannot do specific tasks in their natural state.</p><p>They are able to differentiate into more than 200 specialized cell types needed by our body</p><p>This cell type also has the ability to self-renew</p><h4>Types of Stem Cells</h4><p>Stem cells can be classified in different types.</p><p>The embryonic stem cells are pluripotent, which means that they can develop into any cell type. This type of stem cell can be obtained from donated cord blood or early-stage embryos developed in laboratory techniques.</p><p>On the other hand there are adult stem cells which are already specialized in one tissue function. Then, they can create more stem cells but only with the same function that they develop for their home tissue. This stem cell type can be obtained from donated tissues.</p><p>Additionally, scientists have found a way to restore pluripotent state to adult stem cells in a laboratory so they can act as embryonic stem cells. These stem cell types are called “induced pluripotent stem cells (iPS)”.</p><h4>What Stem Cells Are Used in L.A.T?</h4><p>At Life Altering Stem Cell Therapy Institute, we work with embryonic stem cells obtained from donated blood cord.</p><p>In this way, we guarantee our patients to have an extremely effective therapy with stem cells that can create any specialized cell type needed by their body. At the same time, we fulfill our ethical compromise to use a safe stem cell source due to, such as the placenta, blood cordon is considered biological waste after birth and the removal does not pose any risk for the mother or the child.</p>'}
